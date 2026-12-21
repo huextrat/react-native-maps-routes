@@ -59,7 +59,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/biome@npm:^2.0.0":
+"@biomejs/biome@npm:2.6.11":
   version: 2.6.11
   resolution: "@biomejs/biome@npm:2.6.11"
   dependencies:
@@ -3691,7 +3691,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "react-native-maps-routes@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:^2.0.0"
+    "@biomejs/biome": "npm:2.6.11"
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
     "@semantic-release/changelog": "npm:7.0.0"

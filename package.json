@@ -43,7 +43,7 @@
     "react-native-maps": ">=1.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.0.0",
+    "@biomejs/biome": "2.6.11",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@semantic-release/changelog": "7.0.0",
