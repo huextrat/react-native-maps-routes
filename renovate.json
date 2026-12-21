@@ -1,11 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
-  "ignoreDeps": ["react", "@types/react"],
-  "packageRules": [
-    {
-      "matchUpdateTypes": ["minor", "patch"],
-      "automerge": true
-    }
-  ]
+  "extends": ["github>huextrat/renovate-config", "github>huextrat/renovate-config:react-native-lib"],
+  "ignoreDeps": ["react", "@types/react"]
 }
